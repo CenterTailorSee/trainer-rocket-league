@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "strict": true,
+    "outDir": "dist"
+  },
+  "include": [
+    "*.ts"
+  ],
+  "rev": "zwys-646d"
+}
+# 3uc2p3
