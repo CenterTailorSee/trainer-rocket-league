@@ -1,0 +1,9 @@
+{
+  "name": "trainer-rocket-league",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node --test", "start": "node index.js"},
+  "rev": "c5pe-3112"
+}
+# h2z3m5
