@@ -1,0 +1,16 @@
+{
+  "build": "zqrm-f84380",
+  "stack": [
+    "typescript",
+    "ruby",
+    "java"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 887,
+  "rev": "ub6f-4078"
+}
+# znypd9
