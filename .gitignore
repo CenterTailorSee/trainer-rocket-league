@@ -1,0 +1,7 @@
+# zqrm-f84380
+node_modules/
+.bundle/
+*.tsbuildinfo
+.DS_Store
+# cztm-f16d
+# nryuat
