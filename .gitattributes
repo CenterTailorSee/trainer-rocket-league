@@ -1,0 +1,8 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.java linguist-language=Java linguist-detectable=true
+*.js linguist-language=JavaScript linguist-detectable=true
+*.rb linguist-language=Ruby linguist-detectable=true
+*.ts linguist-language=TypeScript linguist-detectable=true
+# 5vcp-5f77
+# vap69x
